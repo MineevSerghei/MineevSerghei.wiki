@@ -8,6 +8,7 @@ Welcome to the MineevSerghei wiki!
 
 <img src="https://img.shields.io/badge/Python-282C34?logo=python&logoColor=3776AB" alt="Python logo" title="Python" height="25" />
 <img src="https://img.shields.io/badge/Flask-282C34?logo=flask&logoColor=white" alt="Flask logo" title="Flask" height="25" />
+<img src="https://img.shields.io/badge/SQLAlchemy-282C34" alt="SQLAlchemy" title="SQLAlchemy" height="25" />
 
 
 <img src="https://img.shields.io/badge/React-282C34?logo=react&logoColor=61DAFB" alt="React logo" title="React" height="25" />
